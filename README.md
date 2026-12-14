@@ -1,4 +1,5 @@
 # PDF Chatbot 🤖
+![PDF Chatbot Preview](screenshots/chatbot-preview.png)
 
 An AI-powered PDF chatbot that allows users to upload PDF documents, ask questions, and receive intelligent answers based on the content of their documents.
 
@@ -36,7 +37,7 @@ PDF_Chatbot/
 ├── backend/
 │   ├── app.py
 │   ├── requirements.txt
-│   └── .env
+│   
 │
 ├── frontend/
 │   ├── index.html
@@ -52,8 +53,7 @@ PDF_Chatbot/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
+git clone https://github.com/jyotika-tech/PDF-Chatbot.git
 
 ### 2. Navigate to the project
 
